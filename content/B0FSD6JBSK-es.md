@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Avatar: Frontiers of Pandora From the Ashes Edition PS5'
-date: 2026-11-30 11:32:44
+date: 2026-12-04 11:38:37
 image: 'https://m.media-amazon.com/images/I/51KQEri+g1L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0FSD6JBSK/?tag=tolees-21'
 descuento: '50.24'
-average: '24.431111111110926'
+average: '24.160597014925198'
 ---
 
 Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Oler bien
 - De la marca: Estee Lauder
 - Producto de alta calidad
-- Oler bien
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B071P6D6RR{{</world>}}

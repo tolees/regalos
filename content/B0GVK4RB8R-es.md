@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Davidoff Cool Water Eau de Toilette para Hombre | Fragancia fougère aromática icónica para hombre con cilantro menta lavanda y ámbar colonia fresca con un toque marino.'
-date: 2026-11-01 20:54:29
+date: 2026-12-04 07:14:53
 image: 'https://m.media-amazon.com/images/I/31L6FtVVdeL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -9,17 +9,17 @@ author: 'tole.es'
 slug: 'B0GVK4RB8R-es Davidoff Cool Water Eau de Toilette para Hombre |...'
 sku: 'B0GVK4RB8R-es'
 tags: [ 'de','eau','toilette','🇪🇸', ]
-actualPrice: 16.47 EUR
+actualPrice: 15.13 EUR
 currency: EUR
-price: 16.47
+price: 15.13
 comparePrice: 46.0 EUR
 prodname: 'Davidoff Cool Water Eau de Toilette para Hombre | Fragancia fougère aromática icónica para hombre con cilantro menta lavanda y ámbar colonia fresca con un toque marino.'
 country: 'es'
 flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0GVK4RB8R/?tag=tolees-21'
-descuento: '64.20'
-average: '16.47'
+descuento: '67.11'
+average: '15.8'
 ---
 
 En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

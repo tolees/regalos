@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'ROBERTO CAVALLI Paradiso Rosa Eau de Parfum Perfume Floral 75 ml'
-date: 2026-12-01 22:55:23
+date: 2026-12-03 11:46:04
 image: 'https://m.media-amazon.com/images/I/51Is5B-modL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0F9YJXTWL/?tag=tolees-21'
 descuento: '36.95'
-average: '33.440000000000005'
+average: '32.5675'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
