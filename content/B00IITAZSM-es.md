@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'GUESS Seductive Blue Eau de Toilette Perfume Oriental Amaderado 100 ml'
-date: 2026-12-09 07:48:01
+date: 2026-12-10 17:58:32
 image: 'https://m.media-amazon.com/images/I/41K+8JO9OEL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B00IITAZSM/?tag=tolees-21'
 descuento: '15.74'
-average: '24.117142857142856'
+average: '23.242222222222221'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

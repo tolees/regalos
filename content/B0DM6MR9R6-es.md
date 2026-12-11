@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Swarovski Oso Kris La Pareja'
-date: 2026-12-07 20:20:51
+date: 2026-12-10 17:50:56
 image: 'https://m.media-amazon.com/images/I/41IoOOB9HuL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

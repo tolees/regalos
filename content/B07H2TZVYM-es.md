@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LINDT CALENDARIO ARBOL 221g | Formato árbol Figuritas y bombones de chocolate Ideal para la cuenta atrás de Navidad Contenido: 221 g'
-date: 2026-12-04 07:03:23
+date: 2026-12-11 14:01:33
 image: 'https://m.media-amazon.com/images/I/51qRHnLdqQL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B07H2TZVYM/?tag=tolees-21'
 descuento: '47.34'
-average: '12.995000000000001'
+average: '11.996666666666668'
 ---
 
 Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

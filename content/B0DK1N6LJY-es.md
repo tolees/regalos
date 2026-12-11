@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'NIVEA MEN Pack Cuidado Completo Neceser Set de regalo para hombre con crema facial 1 x 75 ml crema hidratante todo el cuerpo 1 x 150 ml bálsamo after shave 1 x 100 ml desodorante 1 x 100 ml'
-date: 2026-12-09 16:22:53
+date: 2026-12-11 08:19:45
 image: 'https://m.media-amazon.com/images/I/41sm5cTQ2nL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0DK1N6LJY/?tag=tolees-21'
 descuento: '38.04'
-average: '12.220999999999998'
+average: '12.2'
 ---
 
 Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

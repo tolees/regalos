@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Jennifer Lopez Live Eau De Parfum Spray 100ml Fine Fragrance from an Approved Stockist'
-date: 2026-12-06 17:54:20
+date: 2026-12-10 20:01:46
 image: 'https://m.media-amazon.com/images/I/41irgAm-FUL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B07H9B7D8F/?tag=tolees-21'
 descuento: '33.71'
-average: '24.66'
+average: '23.638'
 ---
 
 En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

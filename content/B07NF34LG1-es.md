@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Knotted hearts silver ring marca PANDORA
 - Anillo marca PANDORA
+- Knotted hearts silver ring marca PANDORA
 - Referencia 198018-50
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

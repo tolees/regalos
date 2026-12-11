@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'yowin Luces Árbol Navidad 2M 400 LED Luzes Cascada con Enchufe Temporizador | 8 Modos Guirnalda Árbol Navidad Impermeable Luces de Hadas Navideñas para Interior Exterior Jardin Decoración'
-date: 2026-12-04 07:45:27
+date: 2026-12-10 18:08:15
 image: 'https://m.media-amazon.com/images/I/51ZJuOTh4IL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

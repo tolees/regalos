@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'SINGULARU - Collar Dots L Black Enamel. Acero con Acabado Baño de Oro de 18Kt. Cadena de Largo Ajustable 40 cm. Joyas para Mujer'
-date: 2026-12-07 05:23:07
+date: 2026-12-10 15:38:20
 image: 'https://m.media-amazon.com/images/I/21jhzAc2CYL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0CMV4NV3H/?tag=tolees-21'
 descuento: '28.01'
-average: '15.743333333333332'
+average: '15.916153846153845'
 ---
 
 En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

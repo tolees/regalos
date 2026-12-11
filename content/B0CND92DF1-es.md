@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Talla 54
 - Plata de ley
 - transparente
-- Talla 54
 - Circonita cúbica
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

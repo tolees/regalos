@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'HUGO Jeans Eau de Toilette para Hombre | Fragancia masculina aromática fougère con notas de pomelo y menta piperita | 125 ml'
-date: 2026-12-09 02:08:33
+date: 2026-12-11 08:18:33
 image: 'https://m.media-amazon.com/images/I/21s8dvTNIML._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0BSLGLKV6/?tag=tolees-21'
 descuento: '18.44'
-average: '37.4275'
+average: '37.061363636363637'
 ---
 
 Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

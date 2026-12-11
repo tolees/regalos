@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'CALVIN KLEIN CK Everyone Eau de Toilette unisex |Fragancia cítrica unisex de ingredientes de origen natural con notas de naranja jengibre y madera de cedro | 50 ml'
-date: 2026-12-10 07:06:18
+date: 2026-12-11 12:13:00
 image: 'https://m.media-amazon.com/images/I/31P5QzDU01L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B084G8WZFS/?tag=tolees-21'
 descuento: '29.96'
-average: '17.044999999999998'
+average: '16.896666666666668'
 ---
 
 En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

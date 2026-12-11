@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Swarovski Bella V Colgante Talla Redonda Verde Chapado Tono Dorado'
-date: 2026-12-08 15:50:30
+date: 2026-12-11 01:52:27
 image: 'https://m.media-amazon.com/images/I/31HTVRREkgL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

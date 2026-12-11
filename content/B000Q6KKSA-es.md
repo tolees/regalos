@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'CALVIN KLEIN CK Be Eau de Toilette unisex | Perfume unisex con notas de bergamota lavanda especias blancas y sándalo | Fragancia duradera |200 ml'
-date: 2026-12-10 06:28:12
+date: 2026-12-11 13:56:38
 image: 'https://m.media-amazon.com/images/I/21IxkOrv+QL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B000Q6KKSA/?tag=tolees-21'
 descuento: '23.77'
-average: '24.594047619047647'
+average: '24.498828125000028'
 ---
 
 Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

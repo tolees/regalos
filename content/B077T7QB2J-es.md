@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'ROBERTO CAVALLI Florence Eau de Parfum Perfume Chipre Floral 50 ml'
-date: 2026-12-09 12:22:43
+date: 2026-12-10 14:50:02
 image: 'https://m.media-amazon.com/images/I/41nZd1wmGBL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B077T7QB2J/?tag=tolees-21'
 descuento: '42.50'
-average: '25.026666666666664'
+average: '24.807499999999997'
 ---
 
 Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

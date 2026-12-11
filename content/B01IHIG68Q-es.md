@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Lindt bombones de chocolate Swiss Luxury Selection acabados a mano artesanalmente caja de bombones para regalar 230G'
-date: 2026-10-03 15:17:23
+date: 2026-12-10 14:01:36
 image: 'https://m.media-amazon.com/images/I/315wqTL0NqL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

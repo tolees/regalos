@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Es una fragancia de la familia olfativa aromática
-- El perfume inconfundible, masculino y tradicional
 - Eau de Toilette para hombre 1 l
 - La fragancia contiene notas orientales, notas amaderadas, notas especiadas
+- El perfume inconfundible, masculino y tradicional
+- Es una fragancia de la familia olfativa aromática
 - Su aroma es amaderado y especiado
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
