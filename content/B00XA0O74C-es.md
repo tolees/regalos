@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Netlé Caja Roja Bombones 398g | bombones de chocolate con leche ideal para compartir o regalar'
-date: 2026-12-16 17:21:08
+date: 2026-12-18 19:51:54
 image: 'https://m.media-amazon.com/images/I/31W8a6hu6KL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B00XA0O74C/?tag=tolees-21'
 descuento: '25.10'
-average: '10.774074074074091'
+average: '10.700000000000015'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!

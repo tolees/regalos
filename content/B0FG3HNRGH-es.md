@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Haz acrobacias, planea o deslumbra con piruetas
 - Nuevos desafios, más recompensas
+- Haz acrobacias, planea o deslumbra con piruetas
 - Descubre los alrededores de Villa Quién
 
 [🛒 Aquí!!!]({{< param buyurl >}})

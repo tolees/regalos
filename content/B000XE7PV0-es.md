@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Botella de 100 ml
 - Dolce & Gabbana Light Blue Eau De Toilette 100ml Vaporizador
+- Botella de 100 ml
 - Un perfume irresistible
 - Eau de Toilette
 

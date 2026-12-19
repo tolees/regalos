@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Halloween Magic 100 ml Eau de Toilette Mujer Chipre Afrutado Oriental | Fragancia con vaporizador.'
-date: 2026-12-14 21:05:23
+date: 2026-12-18 20:12:28
 image: 'https://m.media-amazon.com/images/I/31zYwEweuNL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B07CQHPYLJ/?tag=tolees-21'
 descuento: '33.01'
-average: '29.505384615384614'
+average: '29.325714285714284'
 ---
 
 Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

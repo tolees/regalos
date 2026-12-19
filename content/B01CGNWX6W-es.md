@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'CALVIN KLEIN Beauty Eau de Parfum para mujer |Fragancia femenina floral con notas de jazmín y madera de cedro | Larga duración | 100ml'
-date: 2026-12-16 09:21:44
+date: 2026-12-18 18:59:57
 image: 'https://m.media-amazon.com/images/I/31LLEqZ+IPL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B01CGNWX6W/?tag=tolees-21'
 descuento: '17.35'
-average: '36.821428571428569'
+average: '36.34625'
 ---
 
 Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Ralph Lauren Polo 67 Eau de Parfum fragancia para hombre 125 ml | Forjado desde la ambición una fusión explosiva de frescura vigorizante y sensualidad ardiente'
-date: 2026-12-16 19:06:33
+date: 2026-12-18 20:14:53
 image: 'https://m.media-amazon.com/images/I/31IMb4scIIL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0DSJW8TYF/?tag=tolees-21'
 descuento: '37.66'
-average: '48.203333333333319'
+average: '48.084285714285706'
 ---
 
 En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
