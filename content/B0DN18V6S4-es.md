@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Estilo: Charm
-- Color: Dorado
 - Marca: Pandora
+- Color: Dorado
 - Tema: Amor
+- Estilo: Charm
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0DN18V6S4{{</world>}}

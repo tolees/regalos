@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Retevis RT388 Walkie Talkie Niños Regalo Niño 6 8 10 para Aventura Cámping | Juguetes Niños 4-12 Años Parque Jardín PMR Walky Talky Cerradura con Teclado Pantalla LCD Pesadilla Antes de Navidad'
-date: 2026-12-23 09:25:33
+date: 2026-12-25 14:44:36
 image: 'https://m.media-amazon.com/images/I/41axTXFWv7L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B011KJ6WLU/?tag=tolees-21'
 descuento: '50.62'
-average: '18.458444444444364'
+average: '18.325434782608618'
 ---
 
 Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

@@ -29,10 +29,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Cuando: para todos los días
-- Tipo: fresca y versátil
-- Para: el
 - Autentica fragancia de UNITED COLORS OF BENETTON Perfumes
 - Recomendaciones de uso: rociar ligeramente en los puntos de pulso: pecho, bíceps y muñecas
+- Tipo: fresca y versátil
+- Para: el
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B07WHBTR9C{{</world>}}

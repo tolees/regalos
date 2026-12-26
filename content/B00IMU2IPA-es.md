@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Producto de belleza
 - Adecuado para tu higiene
+- Producto de belleza
 - Material de calidad
 
 [🛒 Visítala!!!]({{< param buyurl >}})

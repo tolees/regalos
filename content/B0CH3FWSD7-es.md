@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- En la nota de entrada, el pomelo, la bergamota y la piña proporcionan una agradable frescura
-- Un perfume clásico con aroma fresco y perdurable
 - Crossmen, la colonia de toda la vida
+- Un perfume clásico con aroma fresco y perdurable
 - Eau de toilette para hombre - 200 ml
+- En la nota de entrada, el pomelo, la bergamota y la piña proporcionan una agradable frescura
 - Perfecto para el hombre seductor y original
 - La siguiente información se aplica a cada unidad del paquete
 

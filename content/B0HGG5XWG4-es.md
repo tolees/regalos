@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'M&M s Cacahuetes con Chocolate con Leche Caja Regalo Miss Your Face 2x150g | Pack con 2 bolsitas de M&M s de colores en rojo blanco y rosa Ideal para regalar en Navidad'
-date: 2026-12-16 13:06:10
+date: 2026-12-25 17:25:35
 image: 'https://m.media-amazon.com/images/I/510JTZNyIPL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

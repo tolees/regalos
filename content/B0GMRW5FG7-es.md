@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Acorde de azafrán
 - Trío de madera de cedro
+- Acorde de azafrán
 - Acuerdo de manzana
 
 [🛒 Visítala!!!]({{< param buyurl >}})

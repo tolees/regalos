@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Clordeal BATERIA ELECTRONICA - BATERIA INFANTIL y ADULTO. Ideal para NIÑOS y principiantes. Con 9 pads 7 timbres distintos 10 pistas de demostración y 9 rítmicos. El regalo ideal para Navidad'
-date: 2026-12-23 00:31:53
+date: 2026-12-25 21:37:16
 image: 'https://m.media-amazon.com/images/I/517lN9+MEOL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'GREENKINDER Camara Fotos Infantil Instantanea HD/1080P Cámara Instantánea para Niños con Tarjeta y 5 Rollos de Papel Térmico Regalo de Cumpleaños y Navidad para Niños de 3 a 12'
-date: 2026-12-22 22:05:24
+date: 2026-12-24 20:30:41
 image: 'https://m.media-amazon.com/images/I/41tBnosuTPL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
