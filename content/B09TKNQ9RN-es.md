@@ -29,9 +29,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Figura de punto – Envuelto en luces
+- Dimensiones aproximadas: altura 12 cm
 - Jim Shore - Tradiciones de Disney
 - Resina de piedra pintada a mano con efecto tallado de madera
-- Dimensiones aproximadas: altura 12 cm
 - Número de artículo: 6010872
 
 [🛒 Comprar!!!]({{< param buyurl >}})

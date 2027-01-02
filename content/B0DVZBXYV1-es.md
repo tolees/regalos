@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- NOTAS DE SALIDA: Bergamota, Melón, Durazno, Osmanto
-- Fórmula rica en hidratación
 - NOTAS DE FONDO: Sándalo, Musgo
 - NOTAS DE CORAZÓN: Jazmín, Ciclamino
+- NOTAS DE SALIDA: Bergamota, Melón, Durazno, Osmanto
 - Enriquecido con frutas frescas y brillantes y flores ricas
+- Fórmula rica en hidratación
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DVZBXYV1{{</world>}}

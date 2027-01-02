@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Gofunly Camara Fotos Infantil Instantanea con Papel de Foto & Tarjeta | 2 4 Pulgada 1080P HD Pantalla Cámara Instantánea Infantil Navidad & Cumpleaño Regalos para Niños y Niñas de de 3 a 12 Años'
-date: 2026-12-30 21:09:04
+date: 2027-01-02 15:42:31
 image: 'https://m.media-amazon.com/images/I/41PBhpzwn+L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0F8NYH6N7/?tag=tolees-21'
 descuento: '33.41'
-average: '22.346666666666668'
+average: '22.25'
 ---
 
 Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

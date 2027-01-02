@@ -29,9 +29,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - De la marca: Jo Malone
-- Producto de alta calidad
 - Oler bien
 - De la marca Jo Malone
+- Producto de alta calidad
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B074WK9CG8{{</world>}}

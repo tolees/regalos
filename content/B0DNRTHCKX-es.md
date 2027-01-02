@@ -29,9 +29,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Merch para fans y divertido
-- Tu artículo favorito de EMP!
-- Animación, Disney, Fan merch, Navidades, Película, Princesas, Regalos, Series TV
 - ¡Un auténtico destacado para tu casa!
+- Animación, Disney, Fan merch, Navidades, Película, Princesas, Regalos, Series TV
+- Tu artículo favorito de EMP!
 - ¡Funko Pop! con las siguientes características:
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

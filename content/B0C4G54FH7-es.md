@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Acabado: pulido
-- Tipo de cierre: cierre de mosquetón
 - Color: tono oro rosa
+- Tipo de cierre: cierre de mosquetón
+- Acabado: pulido
 - Material: plata de ley
 
 [🛒 Visítala!!!]({{< param buyurl >}})

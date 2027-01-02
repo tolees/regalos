@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Orbit Refreshers Chicles Sabor Hierbabuena 6 paquetes de 30uds | Chicles Sin Azúcar para Refrescar tu Aliento. Combina con chuches o bombones esta Navidad'
-date: 2026-12-29 13:57:34
+date: 2027-01-02 14:12:16
 image: 'https://m.media-amazon.com/images/I/51gYpboI0EL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0C9MS26LN/?tag=tolees-21'
 descuento: '29.24'
-average: '13.449999999999994'
+average: '13.860588235294113'
 ---
 
 Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

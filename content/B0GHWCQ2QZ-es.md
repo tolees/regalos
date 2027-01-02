@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Balsamo Labial 36PCS Bálsamo Labial con 12 Aromas Set Regalo para Mujeres | Sets de labiales hidratantes para labios secos Cuidado labial pequeños regalos para mujeres colegas Navidad y cumpleaños'
-date: 2026-12-31 10:25:47
+date: 2027-01-02 10:25:25
 image: 'https://m.media-amazon.com/images/I/51zfGulQEDL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0GHWCQ2QZ/?tag=tolees-21'
 descuento: '37.55'
-average: '12.978000000000002'
+average: '12.791666666666668'
 ---
 
 Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
